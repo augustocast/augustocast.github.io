@@ -1,5 +1,6 @@
 {% assign current_lang = page.lang | default: site.default_lang %}
 {% assign t = site.data.i18n[current_lang] %}
+{% assign reads_posts = site.posts | where_exp: "post", "post.tags contains 'Lecturas'" | where: "lang", current_lang %}
 
 <nav class="nav">
   <div class="nav-container">
@@ -9,8 +10,9 @@
     <div class="nav-right">
       <ul>
         <li><a href="{{ t.nav.posts_url | prepend: site.baseurl }}">{{ t.nav.posts }}</a></li>
+        {% if reads_posts.size > 0 %}
         <li><a href="{{ t.nav.reads_url | prepend: site.baseurl }}">{{ t.nav.reads }}</a></li>
-        <li><a href="{{ t.nav.links_url | prepend: site.baseurl }}">{{ t.nav.links }}</a></li>
+        {% endif %}
         <li><a href="{{ t.nav.cv_url | prepend: site.baseurl }}">{{ t.nav.cv }}</a></li>
       </ul>
       {% include language-switcher.html %}

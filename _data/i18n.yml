@@ -17,16 +17,18 @@ es:
   catalogue:
     pinned: "Destacado"
   home:
-    tagline: "Data Engineer & ML Product Lead"
-    bio: >
-      Data Engineer especializado en el <strong>diseño y gestión de productos de Machine Learning</strong>,
-      con <strong>8 años de experiencia</strong> en empresas de software, consultoría, academia y sector público.
-    bio_extra: >
-      Motivado por desarrollar soluciones de calidad e impacto. Perfil analítico, fanático de las
-      <strong>buenas prácticas de código</strong>, de prototipar pensando en producción, y enfocado en
-      <strong>detectar las necesidades del negocio</strong> para construir las mejores soluciones técnicas.
-      Actualmente, liderando proyectos de <strong>Image Recognition</strong> para retail y personalización
-      de Ads con <strong>Generative AI</strong>.
+    tagline: "Data Engineer Sr Lead @ Mutt Data"
+    bio: |
+      <p>Lidero equipos y proyectos de tecnología (data engineering, machine learning e IA) de punta a punta. Eso va desde entender el problema de negocio y diseñar la solución hasta llevarla a producción y sostenerla. Mi foco es que la tecnología no se quede en un prototipo, sino que cambie cómo una empresa decide y opera.</p>
+      <p>Hoy, como Data Engineer Sr Lead en Mutt Data, con rol de Technical Delivery Manager:</p>
+      <ul>
+        <li>Lidero 10 personas en 4 proyectos para clientes de e-commerce, consumo masivo y fintech.</li>
+        <li>Diseño propuestas técnico-comerciales y pilotos.</li>
+        <li>Participo en contrataciones, evaluaciones de desempeño y decisiones de promoción.</li>
+      </ul>
+      <p>Antes fui ML Engineer y Data Engineer en Mercado Libre, Cloud Data Engineer en el sector financiero y arquitecto de soluciones a cargo de coordinar un equipo de 20 ingenieros de datos.</p>
+      <p>Mi recorrido no fue lineal. Soy economista (UBA, M.Sc. UdeSA), trabajé en el sector público y en consultoría financiera, y di clases en la UBA, UdeSA y Coderhouse. De ese cruce traigo lo que más pesa en un rol de liderazgo: resolver problemas con información incompleta, evaluar costo-beneficio antes de elegir tecnología y comunicar lo mismo a un equipo técnico y a un directorio.</p>
+      <p>En este blog escribo sobre tecnología.</p>
     cta_cv: "Ver CV"
     cta_posts: "Ver posts"
     latest_posts: "Últimos posts"
@@ -66,15 +68,18 @@ en:
   catalogue:
     pinned: "Pinned"
   home:
-    tagline: "Data Engineer & ML Product Lead"
-    bio: >
-      Data Engineer specialized in the <strong>design and management of Machine Learning products</strong>,
-      with <strong>8 years of experience</strong> across software companies, consulting, academia and the public sector.
-    bio_extra: >
-      Motivated by building solutions with real quality and impact. Analytical profile, big believer in
-      <strong>good coding practices</strong> and prototyping with production in mind, focused on
-      <strong>identifying business needs</strong> to build the best technical solutions. Currently leading
-      <strong>Image Recognition</strong> projects for retail and Ads personalization with <strong>Generative AI</strong>.
+    tagline: "Data Engineer Sr Lead @ Mutt Data"
+    bio: |
+      <p>I lead technology teams and projects (data engineering, machine learning and AI) end to end. That runs from understanding the business problem and designing the solution to shipping it to production and keeping it running. My focus is making sure technology doesn't stall as a prototype, but actually changes how a company decides and operates.</p>
+      <p>Currently, as Data Engineer Sr Lead at Mutt Data, in a Technical Delivery Manager role:</p>
+      <ul>
+        <li>Leading 10 people across 4 projects for clients in e-commerce, consumer goods and fintech.</li>
+        <li>Designing technical-commercial proposals and pilots.</li>
+        <li>Involved in hiring, performance reviews and promotion decisions.</li>
+      </ul>
+      <p>Previously: ML Engineer and Data Engineer at Mercado Libre, Cloud Data Engineer in financial services, and Solutions Architect coordinating a team of 20 data engineers.</p>
+      <p>My path hasn't been linear. I'm an economist (UBA, M.Sc. UdeSA), worked in the public sector and financial consulting, and taught at UBA, UdeSA and Coderhouse. That mix gave me what matters most in a leadership role: solving problems with incomplete information, weighing cost-benefit before picking technology, and explaining the same thing to an engineering team and to a board.</p>
+      <p>On this blog I write about technology.</p>
     cta_cv: "View CV"
     cta_posts: "See posts"
     latest_posts: "Latest posts"

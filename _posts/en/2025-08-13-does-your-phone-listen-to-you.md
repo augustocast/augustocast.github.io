@@ -5,7 +5,7 @@ author: "Augusto"
 date: 2025-08-13 00:52:27 -0300
 tags: [ads, cluster, data]
 description: "Three reasons why that's not actually happening"
-sticky: true
+sticky: false
 permalink: /en/2025-08-13-does-your-phone-listen-to-you/
 translation_url: /2025-08-13/el-celular-te-escucho
 ---
