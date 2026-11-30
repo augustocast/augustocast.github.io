@@ -16,13 +16,13 @@ I lead data engineering and machine learning teams and projects end to end, from
 ### **Data Engineer Sr Lead / Data Engineer Lead** | *Mutt Data*
 *since February 2025*
 
-***Data Engineer Sr Lead*** *(MONTH YEAR - present)*
+***Data Engineer Sr Lead*** *(March 2026 - present)*
 - Technical Delivery Manager role: leading 10 people across 4 concurrent data engineering, machine learning and AI projects for clients in e-commerce, consumer goods and fintech, from discovery and proposal to production.
 - Designing technical-commercial proposals and focused pilots to prove value before scaling.
 - Recent projects: account-takeover fraud detection in e-commerce, contact-center sales attribution, and development of an AI platform.
 - Building and growing teams: technical interviews, performance reviews, promotion decisions and mentoring.
 
-***Data Engineer Lead*** *(February 2025 - MONTH YEAR)*
+***Data Engineer Lead*** *(February 2025 - March 2026)*
 - Led end-to-end delivery of ML solutions: image recognition for retail and ad personalization with generative AI.
 - Defined engineering best practices and took part in mentoring and technical interviews.
 - Researched emerging technologies and their adoption across the company.
