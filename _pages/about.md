@@ -11,6 +11,6 @@ Lidero equipos y proyectos de tecnología (data engineering, machine learning e 
 
 Hoy soy Data Engineer Sr Lead en Mutt Data, con rol de Technical Delivery Manager.
 
-Soy economista (UBA, M.Sc. UdeSA) y di clases en la UBA, UdeSA y Coderhouse. De ese cruce traigo lo que más pesa en un rol de liderazgo: resolver problemas con información incompleta, evaluar costo-beneficio antes de elegir tecnología y comunicar lo mismo a un equipo técnico y a un directorio.
+Soy economista (UBA, M.Sc. UdeSA), trabajé en el sector público y en consultoría financiera, y di clases en la UBA, UdeSA y Coderhouse. De ese cruce traigo lo que más pesa en un rol de liderazgo: resolver problemas con información incompleta, evaluar costo-beneficio antes de elegir tecnología y comunicar lo mismo a un equipo técnico y a un directorio.
 
 En este blog escribo sobre tecnología.
