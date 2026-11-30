@@ -4,7 +4,7 @@ title: "El 'Meat Proxy'. ¿Por qué copiar y pegar respuestas de la IA te está 
 author: "Augusto"
 date: 2026-08-20 00:52:27 -0300
 tags: [ai, coding, learning, llm]
-description: "Qué tareas no es conveniente delegar?"
+description: "¿Qué tareas no conviene delegar?"
 sticky: true
 translation_url: /en/2026-08-20-meat-proxy/
 ---

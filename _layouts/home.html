@@ -16,7 +16,7 @@ layout: default
     <div class="hero-content">
       <h1 class="hero-name">{{ site.author.name }}</h1>
       <p class="hero-tagline">{{ t.home.tagline }}</p>
-      <p class="hero-bio">{{ t.home.bio }} {{ t.home.bio_extra }}</p>
+      <div class="hero-bio">{{ t.home.bio }}</div>
 
       <div class="hero-actions">
         <a href="{{ t.nav.cv_url | prepend: site.baseurl }}" class="btn btn--primary">{{ t.home.cta_cv }}</a>

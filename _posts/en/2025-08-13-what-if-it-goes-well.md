@@ -5,7 +5,7 @@ author: "Augusto"
 date: 2025-08-13 00:52:27 -0300
 tags: [prototyping, notes, learning, obsidian]
 description: "Building my Second Brain and a Prototyping Mindset"
-sticky: true
+sticky: false
 permalink: /en/2025-08-13-what-if-it-goes-well/
 translation_url: /2025-08-13/Y-si-sale-bien
 ---
